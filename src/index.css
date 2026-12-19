@@ -1,1 +1,19 @@
+@import "@fontsource-variable/fraunces";
+@import "@fontsource-variable/dm-sans";
 @import "tailwindcss";
+
+@theme {
+  --color-cream: #F6F0E6;
+  --color-blush: #F2D4D0;
+  --color-charcoal: #2B2B2B;
+  --color-sand: #E4D9C8;
+
+  --font-display: "Fraunces Variable", Georgia, serif;
+  --font-sans: "DM Sans Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-cream font-sans text-charcoal antialiased;
+  }
+}
