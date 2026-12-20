@@ -1,5 +1,7 @@
 @import "@fontsource-variable/fraunces";
 @import "@fontsource-variable/dm-sans";
+@import "@fontsource-variable/noto-naskh-arabic";
+@import "@fontsource-variable/noto-sans-arabic";
 @import "tailwindcss";
 
 @theme {
@@ -8,12 +10,20 @@
   --color-charcoal: #2B2B2B;
   --color-sand: #E4D9C8;
 
-  --font-display: "Fraunces Variable", Georgia, serif;
-  --font-sans: "DM Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces Variable", "Noto Naskh Arabic Variable", Georgia, serif;
+  --font-sans: "DM Sans Variable", "Noto Sans Arabic Variable", ui-sans-serif, system-ui, sans-serif;
 }
 
 @layer base {
   body {
     @apply bg-cream font-sans text-charcoal antialiased;
+  }
+
+  /* Arabic must never be letter-spaced or slanted */
+  [dir='rtl'] * {
+    letter-spacing: normal !important;
+  }
+  [dir='rtl'] em {
+    font-style: normal;
   }
 }

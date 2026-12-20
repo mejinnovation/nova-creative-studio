@@ -1,24 +1,27 @@
 import { Link } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
 import { products } from '../../data/products'
 import ProductCard from '../ui/ProductCard'
 
 export default function FeaturedProducts() {
+  const { t } = useTranslation()
+
   return (
     <section className="mx-auto max-w-7xl px-6 py-20">
       <div className="mb-12 flex items-end justify-between">
         <div>
           <p className="text-xs uppercase tracking-[0.3em] text-charcoal/60">
-            Digital products
+            {t('featured.eyebrow')}
           </p>
           <h2 className="mt-3 font-display text-4xl font-light md:text-5xl">
-            Featured products
+            {t('featured.title')}
           </h2>
         </div>
         <Link
           to="/shop"
           className="hidden text-sm underline underline-offset-4 md:block"
         >
-          View all
+          {t('featured.viewAll')}
         </Link>
       </div>
 

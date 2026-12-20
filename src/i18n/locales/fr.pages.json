@@ -1,0 +1,69 @@
+{
+  "about": {
+    "eyebrow": "À propos",
+    "title": "Un studio créatif passionné par le design réfléchi.",
+    "p1": "Nova Creative Studio aide les entreprises à se présenter avec clarté et caractère, et propose des produits numériques aux créateurs qui souhaitent travailler avec de beaux fichiers prêts à l'emploi.",
+    "p2": "Racontez ici l'histoire de votre studio : qui vous êtes, ce qui vous anime et ce que vos clients peuvent attendre de votre collaboration.",
+    "guides": "Ce qui nous guide",
+    "values": {
+      "intention": {
+        "title": "Intention",
+        "text": "Rien n'entre dans un design sans raison."
+      },
+      "craft": {
+        "title": "Savoir-faire",
+        "text": "Nous soignons les petits détails pour que l'ensemble paraisse naturel."
+      },
+      "clarity": {
+        "title": "Clarté",
+        "text": "Un bon design est facile à comprendre, à utiliser et à croire."
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Parlons de votre projet.",
+    "text": "Dites-nous en quelques mots ce dont vous avez besoin et nous vous répondrons.",
+    "name": "Votre nom",
+    "email": "Adresse e-mail",
+    "topic": "De quoi s'agit-il ?",
+    "topics": {
+      "services": "Services créatifs",
+      "products": "Produits numériques",
+      "other": "Autre chose"
+    },
+    "message": "Votre message",
+    "send": "Envoyer le message",
+    "notice": "Ce formulaire n'est pas encore connecté. L'envoi sera bientôt activé.",
+    "asideTitle": "Coordonnées du studio",
+    "asideText": "L'e-mail, l'adresse et les horaires d'ouverture apparaîtront ici."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions fréquentes.",
+    "items": {
+      "what": {
+        "q": "Que propose Nova Creative Studio ?",
+        "a": "Des services créatifs pour les entreprises, comme l'identité de marque, le design web et l'impression, ainsi que des produits numériques à télécharger et utiliser."
+      },
+      "products": {
+        "q": "Comment fonctionnent les produits numériques ?",
+        "a": "Les produits numériques sont des fichiers à télécharger. Le paiement en ligne sera bientôt disponible."
+      },
+      "custom": {
+        "q": "Puis-je demander un projet sur mesure ?",
+        "a": "Oui. Envoyez-nous un message via la page Contact avec quelques détails et nous vous répondrons."
+      },
+      "contact": {
+        "q": "Comment vous contacter ?",
+        "a": "Utilisez le formulaire de la page Contact. Des coordonnées directes seront ajoutées bientôt."
+      }
+    }
+  },
+  "notFound": {
+    "eyebrow": "Erreur 404",
+    "title": "Cette page est introuvable.",
+    "text": "La page a peut-être été déplacée, ou l'adresse est incorrecte.",
+    "back": "Retour à l'accueil"
+  }
+}

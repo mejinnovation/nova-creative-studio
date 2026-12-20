@@ -1,8 +1,11 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
+import { useTranslation } from 'react-i18next'
 
 export default function Hero() {
+  const { t } = useTranslation()
+
   return (
     <section className="mx-auto grid max-w-7xl items-center gap-12 px-6 pb-20 pt-16 md:grid-cols-12 md:pt-28">
       <motion.div
@@ -12,15 +15,13 @@ export default function Hero() {
         transition={{ duration: 0.8, ease: 'easeOut' }}
       >
         <p className="mb-6 text-xs uppercase tracking-[0.3em] text-charcoal/60">
-          Creative studio &amp; digital products
+          {t('hero.eyebrow')}
         </p>
         <h1 className="font-display text-5xl font-light leading-[1.05] tracking-tight md:text-7xl">
-          Design that gives your brand{' '}
-          <em className="italic">a quiet confidence.</em>
+          {t('hero.titleStart')} <em className="italic">{t('hero.titleEm')}</em>
         </h1>
         <p className="mt-8 max-w-lg text-lg text-charcoal/70">
-          Creative services for ambitious businesses, and carefully crafted
-          digital products you can download today.
+          {t('hero.text')}
         </p>
 
         <div className="mt-10 flex flex-wrap gap-4">
@@ -28,17 +29,17 @@ export default function Hero() {
             to="/shop"
             className="group inline-flex items-center gap-2 rounded-full bg-charcoal px-7 py-3.5 text-sm text-cream transition hover:bg-charcoal/85"
           >
-            Explore the shop
+            {t('hero.ctaShop')}
             <ArrowRight
               size={16}
-              className="transition group-hover:translate-x-1"
+              className="transition group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1"
             />
           </Link>
           <a
             href="#services"
             className="rounded-full border border-charcoal/20 px-7 py-3.5 text-sm transition hover:border-charcoal"
           >
-            Our services
+            {t('hero.ctaServices')}
           </a>
         </div>
       </motion.div>

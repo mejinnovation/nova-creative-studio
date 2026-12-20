@@ -1,0 +1,133 @@
+{
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "Creative studio & digital products",
+    "titleStart": "Design that gives your brand",
+    "titleEm": "a quiet confidence.",
+    "text": "Creative services for ambitious businesses, and carefully crafted digital products you can download today.",
+    "ctaShop": "Explore the shop",
+    "ctaServices": "Our services"
+  },
+  "footer": {
+    "tagline": "Creative services for businesses and digital products for makers, designed with care.",
+    "explore": "Explore",
+    "studio": "Studio",
+    "faq": "FAQ",
+    "rights": "© {{year}} Nova Creative Studio",
+    "credit": "Developed by MEJ Innovation"
+  },
+  "featured": {
+    "eyebrow": "Digital products",
+    "title": "Featured products",
+    "viewAll": "View all"
+  },
+  "services": {
+    "eyebrow": "Creative services",
+    "homeTitle": "Thoughtful design for businesses that care about detail.",
+    "pageTitle": "Design for businesses that care about detail.",
+    "pageText": "From first sketch to final files, we shape your brand with intention.",
+    "cta": "Start a project",
+    "items": {
+      "branding": {
+        "title": "Brand Identity",
+        "description": "Logos, color systems and brand guidelines built to last."
+      },
+      "web": {
+        "title": "Web Design",
+        "description": "Fast, elegant websites designed around your customers."
+      },
+      "content": {
+        "title": "Social Content",
+        "description": "Consistent, on-brand visuals for your social channels."
+      },
+      "print": {
+        "title": "Print & Packaging",
+        "description": "Menus, brochures and packaging ready for production."
+      }
+    }
+  },
+  "portfolio": {
+    "eyebrow": "Selected work",
+    "title": "Portfolio",
+    "pageText": "A look at the projects we are proud of. Sample content for now.",
+    "sample": "Sample Project {{n}}"
+  },
+  "why": {
+    "eyebrow": "Why Nova",
+    "title": "A studio built around care.",
+    "items": {
+      "detail": {
+        "title": "Detail-first design",
+        "text": "Every spacing, color and typeface choice is deliberate."
+      },
+      "ready": {
+        "title": "Ready to use",
+        "text": "Digital products are made to be downloaded and used right away."
+      },
+      "process": {
+        "title": "Clear process",
+        "text": "You always know what happens next, from brief to delivery."
+      },
+      "local": {
+        "title": "Local understanding",
+        "text": "Design shaped by Moroccan businesses and their customers."
+      }
+    }
+  },
+  "shop": {
+    "title": "Shop",
+    "text": "Downloadable templates, guides and presentations, made to be used straight away.",
+    "all": "All"
+  },
+  "product": {
+    "back": "Back to shop",
+    "notFound": "Product not found",
+    "soon": "Purchase coming soon"
+  },
+  "categories": {
+    "templates": "Templates",
+    "presentations": "Presentations",
+    "guides": "Guides"
+  },
+  "products": {
+    "1": {
+      "name": "Brand Identity Kit",
+      "description": "A complete starter kit for building a consistent brand identity."
+    },
+    "2": {
+      "name": "Social Media Pack",
+      "description": "Editable post and story layouts for a cohesive social feed."
+    },
+    "3": {
+      "name": "Pitch Deck Bundle",
+      "description": "Clean slide layouts to present your ideas with clarity."
+    },
+    "4": {
+      "name": "Editorial Font Guide",
+      "description": "A practical guide to pairing typefaces with confidence."
+    },
+    "5": {
+      "name": "Menu Template Set",
+      "description": "Elegant menu layouts ready to adapt for any venue."
+    },
+    "6": {
+      "name": "Proposal Deck",
+      "description": "A structured deck for presenting proposals to clients."
+    },
+    "7": {
+      "name": "Color Palette Guide",
+      "description": "Learn to build and apply colour palettes that work."
+    },
+    "8": {
+      "name": "Logo Presentation Kit",
+      "description": "Present your logo work professionally to clients."
+    }
+  }
+}

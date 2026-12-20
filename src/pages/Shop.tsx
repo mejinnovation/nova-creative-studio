@@ -1,25 +1,26 @@
 import { useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import { products } from '../data/products'
 import ProductCard from '../components/ui/ProductCard'
 
-const categories = ['All', ...Array.from(new Set(products.map((p) => p.category)))]
+const categories = ['all', ...Array.from(new Set(products.map((p) => p.category)))]
 
 export default function Shop() {
-  const [active, setActive] = useState('All')
+  const { t } = useTranslation()
+  const [active, setActive] = useState('all')
 
   const filtered =
-    active === 'All' ? products : products.filter((p) => p.category === active)
+    active === 'all' ? products : products.filter((p) => p.category === active)
 
   return (
     <section className="mx-auto max-w-7xl px-6 py-16">
       <p className="text-xs uppercase tracking-[0.3em] text-charcoal/60">
-        Digital products
+        {t('featured.eyebrow')}
       </p>
-      <h1 className="mt-3 font-display text-5xl font-light md:text-6xl">Shop</h1>
-      <p className="mt-4 max-w-xl text-charcoal/70">
-        Downloadable templates, guides and presentations, made to be used
-        straight away.
-      </p>
+      <h1 className="mt-3 font-display text-5xl font-light md:text-6xl">
+        {t('shop.title')}
+      </h1>
+      <p className="mt-4 max-w-xl text-charcoal/70">{t('shop.text')}</p>
 
       <div className="mt-10 flex flex-wrap gap-3">
         {categories.map((c) => (
@@ -32,7 +33,7 @@ export default function Shop() {
                 : 'border-charcoal/20 hover:border-charcoal'
             }`}
           >
-            {c}
+            {c === 'all' ? t('shop.all') : t(`categories.${c}`)}
           </button>
         ))}
       </div>

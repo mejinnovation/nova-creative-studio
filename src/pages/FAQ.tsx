@@ -1,27 +1,31 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Minus, Plus } from 'lucide-react'
+import { useTranslation } from 'react-i18next'
 import PageHeader from '../components/ui/PageHeader'
-import { faqs } from '../data/faqs'
+import { faqIds } from '../data/faqs'
 
 export default function FAQ() {
+  const { t } = useTranslation()
   const [openIndex, setOpenIndex] = useState<number | null>(0)
 
   return (
     <>
-      <PageHeader eyebrow="FAQ" title="Frequently asked questions." />
+      <PageHeader eyebrow={t('faq.eyebrow')} title={t('faq.title')} />
 
       <section className="mx-auto max-w-3xl px-6 pb-20">
-        {faqs.map((f, i) => {
+        {faqIds.map((id, i) => {
           const open = openIndex === i
           return (
-            <div key={f.question} className="border-t border-charcoal/15 last:border-b">
+            <div key={id} className="border-t border-charcoal/15 last:border-b">
               <button
                 onClick={() => setOpenIndex(open ? null : i)}
-                className="flex w-full items-center justify-between gap-6 py-6 text-left"
+                className="flex w-full items-center justify-between gap-6 py-6 text-start"
                 aria-expanded={open}
               >
-                <span className="font-display text-2xl">{f.question}</span>
+                <span className="font-display text-2xl">
+                  {t(`faq.items.${id}.q`)}
+                </span>
                 {open ? <Minus size={20} /> : <Plus size={20} />}
               </button>
 
@@ -34,7 +38,9 @@ export default function FAQ() {
                     transition={{ duration: 0.3 }}
                     className="overflow-hidden"
                   >
-                    <p className="max-w-xl pb-6 text-charcoal/70">{f.answer}</p>
+                    <p className="max-w-xl pb-6 text-charcoal/70">
+                      {t(`faq.items.${id}.a`)}
+                    </p>
                   </motion.div>
                 )}
               </AnimatePresence>

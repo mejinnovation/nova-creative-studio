@@ -1,0 +1,133 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "shop": "Boutique",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "about": "À propos",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "Studio créatif & produits numériques",
+    "titleStart": "Un design qui donne à votre marque",
+    "titleEm": "une confiance tranquille.",
+    "text": "Des services créatifs pour les entreprises ambitieuses, et des produits numériques soignés à télécharger dès aujourd'hui.",
+    "ctaShop": "Découvrir la boutique",
+    "ctaServices": "Nos services"
+  },
+  "footer": {
+    "tagline": "Des services créatifs pour les entreprises et des produits numériques pour les créateurs, conçus avec soin.",
+    "explore": "Explorer",
+    "studio": "Le studio",
+    "faq": "FAQ",
+    "rights": "© {{year}} Nova Creative Studio",
+    "credit": "Développé par MEJ Innovation"
+  },
+  "featured": {
+    "eyebrow": "Produits numériques",
+    "title": "Produits à la une",
+    "viewAll": "Tout voir"
+  },
+  "services": {
+    "eyebrow": "Services créatifs",
+    "homeTitle": "Un design soigné pour les entreprises attachées aux détails.",
+    "pageTitle": "Du design pour les entreprises attachées aux détails.",
+    "pageText": "Du premier croquis aux fichiers finaux, nous façonnons votre marque avec intention.",
+    "cta": "Démarrer un projet",
+    "items": {
+      "branding": {
+        "title": "Identité de marque",
+        "description": "Logos, systèmes de couleurs et chartes graphiques conçus pour durer."
+      },
+      "web": {
+        "title": "Design web",
+        "description": "Des sites rapides et élégants, pensés pour vos clients."
+      },
+      "content": {
+        "title": "Contenu social",
+        "description": "Des visuels cohérents et fidèles à votre marque pour vos réseaux."
+      },
+      "print": {
+        "title": "Print & packaging",
+        "description": "Menus, brochures et emballages prêts pour la production."
+      }
+    }
+  },
+  "portfolio": {
+    "eyebrow": "Réalisations choisies",
+    "title": "Portfolio",
+    "pageText": "Un aperçu des projets dont nous sommes fiers. Contenu d'exemple pour le moment.",
+    "sample": "Projet exemple {{n}}"
+  },
+  "why": {
+    "eyebrow": "Pourquoi Nova",
+    "title": "Un studio construit autour du soin.",
+    "items": {
+      "detail": {
+        "title": "Un design axé sur le détail",
+        "text": "Chaque espacement, couleur et typographie est un choix délibéré."
+      },
+      "ready": {
+        "title": "Prêt à l'emploi",
+        "text": "Les produits numériques sont conçus pour être téléchargés et utilisés immédiatement."
+      },
+      "process": {
+        "title": "Un processus clair",
+        "text": "Vous savez toujours ce qui suit, du brief à la livraison."
+      },
+      "local": {
+        "title": "Une compréhension locale",
+        "text": "Un design façonné par les entreprises marocaines et leurs clients."
+      }
+    }
+  },
+  "shop": {
+    "title": "Boutique",
+    "text": "Des modèles, guides et présentations à télécharger, conçus pour être utilisés tout de suite.",
+    "all": "Tout"
+  },
+  "product": {
+    "back": "Retour à la boutique",
+    "notFound": "Produit introuvable",
+    "soon": "Achat bientôt disponible"
+  },
+  "categories": {
+    "templates": "Modèles",
+    "presentations": "Présentations",
+    "guides": "Guides"
+  },
+  "products": {
+    "1": {
+      "name": "Kit d'identité de marque",
+      "description": "Un kit de départ complet pour construire une identité de marque cohérente."
+    },
+    "2": {
+      "name": "Pack réseaux sociaux",
+      "description": "Des modèles de publications et de stories modifiables pour un fil cohérent."
+    },
+    "3": {
+      "name": "Pack Pitch Deck",
+      "description": "Des mises en page claires pour présenter vos idées avec netteté."
+    },
+    "4": {
+      "name": "Guide des polices éditoriales",
+      "description": "Un guide pratique pour associer les typographies avec assurance."
+    },
+    "5": {
+      "name": "Set de modèles de menus",
+      "description": "Des mises en page de menus élégantes à adapter à tout établissement."
+    },
+    "6": {
+      "name": "Présentation de proposition",
+      "description": "Une présentation structurée pour présenter vos propositions aux clients."
+    },
+    "7": {
+      "name": "Guide des palettes de couleurs",
+      "description": "Apprenez à créer et appliquer des palettes de couleurs efficaces."
+    },
+    "8": {
+      "name": "Kit de présentation de logo",
+      "description": "Présentez votre travail de logo de façon professionnelle à vos clients."
+    }
+  }
+}

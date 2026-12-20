@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import PageHeader from '../components/ui/PageHeader'
 import { projects } from '../data/projects'
 
@@ -9,12 +10,14 @@ const tones = {
 }
 
 export default function Portfolio() {
+  const { t } = useTranslation()
+
   return (
     <>
       <PageHeader
-        eyebrow="Selected work"
-        title="Portfolio"
-        text="A look at the projects we are proud of. Sample content for now."
+        eyebrow={t('portfolio.eyebrow')}
+        title={t('portfolio.title')}
+        text={t('portfolio.pageText')}
       />
 
       <section className="mx-auto max-w-7xl px-6 pb-20">
@@ -33,9 +36,11 @@ export default function Portfolio() {
               <div className="absolute inset-0 origin-bottom scale-y-0 bg-charcoal/10 transition duration-500 group-hover:scale-y-100" />
               <div className="relative">
                 <p className="text-xs uppercase tracking-[0.25em] opacity-60">
-                  {p.type}
+                  {t(`services.items.${p.service}.title`)}
                 </p>
-                <h3 className="mt-1 font-display text-2xl">{p.title}</h3>
+                <h3 className="mt-1 font-display text-2xl">
+                  {t('portfolio.sample', { n: p.id })}
+                </h3>
               </div>
             </motion.article>
           ))}

@@ -1,15 +1,18 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
+import { useTranslation } from 'react-i18next'
 import PageHeader from '../components/ui/PageHeader'
 import { services } from '../data/services'
 
 export default function Services() {
+  const { t } = useTranslation()
+
   return (
     <>
       <PageHeader
-        eyebrow="Creative services"
-        title="Design for businesses that care about detail."
-        text="From first sketch to final files, we shape your brand with intention."
+        eyebrow={t('services.eyebrow')}
+        title={t('services.pageTitle')}
+        text={t('services.pageText')}
       />
 
       <section className="mx-auto max-w-7xl px-6 pb-20">
@@ -22,8 +25,12 @@ export default function Services() {
               <span className="font-display text-xl text-charcoal/40 md:col-span-1">
                 {String(i + 1).padStart(2, '0')}
               </span>
-              <h2 className="font-display text-3xl md:col-span-4">{s.title}</h2>
-              <p className="text-charcoal/70 md:col-span-5">{s.description}</p>
+              <h2 className="font-display text-3xl md:col-span-4">
+                {t(`services.items.${s.id}.title`)}
+              </h2>
+              <p className="text-charcoal/70 md:col-span-5">
+                {t(`services.items.${s.id}.description`)}
+              </p>
               <s.icon
                 size={28}
                 strokeWidth={1.25}
@@ -38,10 +45,10 @@ export default function Services() {
             to="/contact"
             className="group inline-flex items-center gap-2 rounded-full bg-charcoal px-7 py-3.5 text-sm text-cream transition hover:bg-charcoal/85"
           >
-            Start a project
+            {t('services.cta')}
             <ArrowRight
               size={16}
-              className="transition group-hover:translate-x-1"
+              className="transition group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1"
             />
           </Link>
         </div>
