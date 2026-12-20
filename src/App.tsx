@@ -1,19 +1,29 @@
+import { Route, Routes } from 'react-router-dom'
+import Layout from './components/layout/Layout'
+import Home from './pages/Home'
+import Shop from './pages/Shop'
+import ProductDetail from './pages/ProductDetail'
+import Services from './pages/Services'
+import Portfolio from './pages/Portfolio'
+import About from './pages/About'
+import Contact from './pages/Contact'
+import FAQ from './pages/FAQ'
+import NotFound from './pages/NotFound'
+
 export default function App() {
   return (
-    <div className="flex min-h-screen flex-col items-center justify-center gap-6">
-      <h1 className="font-display text-6xl font-light tracking-tight">
-        Nova Creative Studio
-      </h1>
-      <p className="text-sm uppercase tracking-[0.3em] text-charcoal/60">
-        Developed by MEJ Innovation
-      </p>
-      <div className="flex gap-3">
-        <span className="rounded-full bg-blush px-5 py-2 text-sm">Blush</span>
-        <span className="rounded-full bg-sand px-5 py-2 text-sm">Sand</span>
-        <span className="rounded-full bg-charcoal px-5 py-2 text-sm text-cream">
-          Charcoal
-        </span>
-      </div>
-    </div>
+    <Routes>
+      <Route element={<Layout />}>
+        <Route path="/" element={<Home />} />
+        <Route path="/shop" element={<Shop />} />
+        <Route path="/shop/:id" element={<ProductDetail />} />
+        <Route path="/services" element={<Services />} />
+        <Route path="/portfolio" element={<Portfolio />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/faq" element={<FAQ />} />
+        <Route path="*" element={<NotFound />} />
+      </Route>
+    </Routes>
   )
 }
