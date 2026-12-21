@@ -1,17 +1,22 @@
 import i18n from 'i18next'
 import { initReactI18next } from 'react-i18next'
-import en from './locales/en.json'
-import fr from './locales/fr.json'
-import ar from './locales/ar.json'
-import enPages from './locales/en.pages.json'
-import frPages from './locales/fr.pages.json'
-import arPages from './locales/ar.pages.json'
 
 export const languages = [
   { code: 'en', label: 'EN', dir: 'ltr' },
   { code: 'fr', label: 'FR', dir: 'ltr' },
   { code: 'ar', label: 'عربي', dir: 'rtl' },
 ] as const
+
+const modules = import.meta.glob<Record<string, unknown>>('./locales/*.json', {
+  eager: true,
+  import: 'default',
+})
+
+function bundle(lang: string) {
+  return Object.entries(modules)
+    .filter(([path]) => path.startsWith(`./locales/${lang}.`))
+    .reduce((acc, [, content]) => ({ ...acc, ...content }), {})
+}
 
 function getSavedLanguage(): string {
   try {
@@ -36,9 +41,9 @@ function applyLanguage(code: string) {
 
 i18n.use(initReactI18next).init({
   resources: {
-    en: { translation: { ...en, ...enPages } },
-    fr: { translation: { ...fr, ...frPages } },
-    ar: { translation: { ...ar, ...arPages } },
+    en: { translation: bundle('en') },
+    fr: { translation: bundle('fr') },
+    ar: { translation: bundle('ar') },
   },
   lng: getSavedLanguage(),
   fallbackLng: 'en',

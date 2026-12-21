@@ -2,6 +2,7 @@ import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
+import { image } from '../../lib/images'
 
 export default function Hero() {
   const { t } = useTranslation()
@@ -50,12 +51,11 @@ export default function Hero() {
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 1, delay: 0.2, ease: 'easeOut' }}
       >
-        <div className="relative aspect-[4/5] overflow-hidden rounded-t-full bg-blush">
-          <div className="absolute -bottom-16 -right-16 h-72 w-72 rounded-full bg-sand" />
-          <p className="absolute bottom-6 left-6 text-xs uppercase tracking-[0.25em] text-charcoal/50">
-            Image placeholder
-          </p>
-        </div>
+        <img
+          src={image('hero')}
+          alt=""
+          className="aspect-[4/5] w-full rounded-t-full object-cover"
+        />
       </motion.div>
     </section>
   )

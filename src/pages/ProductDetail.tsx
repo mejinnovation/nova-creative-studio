@@ -3,12 +3,7 @@ import { ArrowLeft } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { products } from '../data/products'
 import { formatPrice } from '../lib/format'
-
-const tones = {
-  blush: 'bg-blush',
-  sand: 'bg-sand',
-  charcoal: 'bg-charcoal',
-}
+import { image } from '../lib/images'
 
 export default function ProductDetail() {
   const { t, i18n } = useTranslation()
@@ -26,6 +21,8 @@ export default function ProductDetail() {
     )
   }
 
+  const name = t(`products.${product.id}.name`)
+
   return (
     <section className="mx-auto max-w-7xl px-6 py-16">
       <Link
@@ -36,15 +33,17 @@ export default function ProductDetail() {
       </Link>
 
       <div className="mt-10 grid gap-12 md:grid-cols-2">
-        <div className={`aspect-[4/5] rounded-sm ${tones[product.tone]}`} />
+        <img
+          src={image(`product-${product.id}`)}
+          alt={name}
+          className="aspect-[4/5] w-full rounded-sm object-cover"
+        />
 
         <div className="flex flex-col justify-center">
           <p className="text-xs uppercase tracking-[0.3em] text-charcoal/60">
             {t(`categories.${product.category}`)}
           </p>
-          <h1 className="mt-3 font-display text-5xl font-light">
-            {t(`products.${product.id}.name`)}
-          </h1>
+          <h1 className="mt-3 font-display text-5xl font-light">{name}</h1>
           <p className="mt-4 text-2xl">
             {formatPrice(product.price, i18n.language)}
           </p>

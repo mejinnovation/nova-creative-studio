@@ -1,0 +1,37 @@
+{
+  "seo": {
+    "site": "Nova Creative Studio",
+    "home": {
+      "title": "Nova Creative Studio | Creative services & digital products",
+      "description": "Premium creative services for businesses and downloadable digital products, designed with care."
+    },
+    "shop": {
+      "title": "Shop",
+      "description": "Browse downloadable templates, guides and presentations from Nova Creative Studio."
+    },
+    "services": {
+      "title": "Creative Services",
+      "description": "Brand identity, web design, social content and print design for businesses that care about detail."
+    },
+    "portfolio": {
+      "title": "Portfolio",
+      "description": "A selection of projects from Nova Creative Studio."
+    },
+    "about": {
+      "title": "About Us",
+      "description": "Learn about Nova Creative Studio and what guides our work."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Get in touch with Nova Creative Studio to discuss your project."
+    },
+    "faq": {
+      "title": "FAQ",
+      "description": "Answers to common questions about Nova Creative Studio and our digital products."
+    },
+    "notFound": {
+      "title": "Page not found",
+      "description": "The page you are looking for could not be found."
+    }
+  }
+}

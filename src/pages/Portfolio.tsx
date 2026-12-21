@@ -2,12 +2,7 @@ import { motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import PageHeader from '../components/ui/PageHeader'
 import { projects } from '../data/projects'
-
-const tones = {
-  blush: 'bg-blush',
-  sand: 'bg-sand',
-  charcoal: 'bg-charcoal text-cream',
-}
+import { image } from '../lib/images'
 
 export default function Portfolio() {
   const { t } = useTranslation()
@@ -21,7 +16,7 @@ export default function Portfolio() {
       />
 
       <section className="mx-auto max-w-7xl px-6 pb-20">
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2">
           {projects.map((p) => (
             <motion.article
               key={p.id}
@@ -29,16 +24,19 @@ export default function Portfolio() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.7 }}
-              className={`group relative flex aspect-[4/3] items-end overflow-hidden rounded-sm p-6 ${
-                tones[p.tone]
-              } ${p.wide ? 'md:col-span-2' : ''}`}
+              className="group relative aspect-[4/3] overflow-hidden rounded-sm"
             >
-              <div className="absolute inset-0 origin-bottom scale-y-0 bg-charcoal/10 transition duration-500 group-hover:scale-y-100" />
-              <div className="relative">
-                <p className="text-xs uppercase tracking-[0.25em] opacity-60">
+              <img
+                src={image(`project-${p.id}`)}
+                alt=""
+                loading="lazy"
+                className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+              />
+              <div className="absolute bottom-5 start-5 rounded-sm bg-cream/90 px-4 py-3 backdrop-blur">
+                <p className="text-[10px] uppercase tracking-[0.25em] text-charcoal/60">
                   {t(`services.items.${p.service}.title`)}
                 </p>
-                <h3 className="mt-1 font-display text-2xl">
+                <h3 className="font-display text-lg">
                   {t('portfolio.sample', { n: p.id })}
                 </h3>
               </div>

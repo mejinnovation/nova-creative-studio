@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import { Menu, X } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
+import novaMark from '../../assets/nova-mark.svg'
 import LanguageSwitcher from './LanguageSwitcher'
 
 const links = [
@@ -20,7 +21,11 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-sand bg-cream/90 backdrop-blur">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 py-5">
-        <Link to="/" className="font-display text-xl tracking-tight">
+        <Link
+          to="/"
+          className="flex items-center gap-3 font-display text-xl tracking-tight"
+        >
+                    <img src={novaMark} alt="" className="h-7 w-auto" />
           Nova Creative Studio
         </Link>
 

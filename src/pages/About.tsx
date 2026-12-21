@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import PageHeader from '../components/ui/PageHeader'
+import { image } from '../lib/images'
 
 const values = ['intention', 'craft', 'clarity']
 
@@ -12,12 +13,11 @@ export default function About() {
 
       <section className="mx-auto grid max-w-7xl items-center gap-12 px-6 pb-20 md:grid-cols-12">
         <div className="md:col-span-5">
-          <div className="relative aspect-[4/5] overflow-hidden rounded-t-full bg-blush">
-            <div className="absolute -bottom-16 -left-16 h-72 w-72 rounded-full bg-sand" />
-            <p className="absolute bottom-6 right-6 text-xs uppercase tracking-[0.25em] text-charcoal/50">
-              Image placeholder
-            </p>
-          </div>
+          <img
+            src={image('about')}
+            alt=""
+            className="aspect-[4/5] w-full rounded-t-full object-cover"
+          />
         </div>
 
         <div className="space-y-6 text-lg text-charcoal/70 md:col-span-6 md:col-start-7">

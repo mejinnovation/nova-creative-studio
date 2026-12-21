@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import novaMarkLight from '../../assets/nova-mark-light.svg'
 
 type FooterLink = { to: string; key: string }
 
@@ -43,6 +44,7 @@ export default function Footer() {
     <footer className="mt-24 bg-charcoal text-cream">
       <div className="mx-auto grid max-w-7xl gap-12 px-6 py-16 md:grid-cols-12">
         <div className="md:col-span-6">
+                      <img src={novaMarkLight} alt="" className="mb-6 h-10 w-auto" />
           <p className="font-display text-3xl font-light">
             Nova Creative Studio
           </p>

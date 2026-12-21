@@ -1,0 +1,37 @@
+{
+  "seo": {
+    "site": "Nova Creative Studio",
+    "home": {
+      "title": "Nova Creative Studio | خدمات إبداعية ومنتجات رقمية",
+      "description": "خدمات إبداعية راقية للشركات ومنتجات رقمية قابلة للتحميل، مصممة بعناية."
+    },
+    "shop": {
+      "title": "المتجر",
+      "description": "تصفح القوالب والأدلة والعروض التقديمية القابلة للتحميل من Nova Creative Studio."
+    },
+    "services": {
+      "title": "الخدمات الإبداعية",
+      "description": "هوية بصرية وتصميم مواقع ومحتوى اجتماعي وتصميم مطبوعات للشركات التي تهتم بالتفاصيل."
+    },
+    "portfolio": {
+      "title": "أعمالنا",
+      "description": "مجموعة مختارة من مشاريع Nova Creative Studio."
+    },
+    "about": {
+      "title": "من نحن",
+      "description": "تعرّف على Nova Creative Studio وما يوجّه عملنا."
+    },
+    "contact": {
+      "title": "اتصل بنا",
+      "description": "تواصل مع Nova Creative Studio لمناقشة مشروعك."
+    },
+    "faq": {
+      "title": "الأسئلة الشائعة",
+      "description": "إجابات عن الأسئلة الشائعة حول Nova Creative Studio ومنتجاتنا الرقمية."
+    },
+    "notFound": {
+      "title": "الصفحة غير موجودة",
+      "description": "تعذّر العثور على الصفحة التي تبحث عنها."
+    }
+  }
+}
